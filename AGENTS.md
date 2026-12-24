@@ -1,5 +1,7 @@
 # Agent guide: Sendable
 
+Predict and preemptively address my criticisms.
+
 Sendable is an email deliverability audit tool. It ships as a skill that an agent
 downloads and runs. It has no service, no account, and no database. `SKILL.md` is
 the contract that an agent reads. This file is the contract for work on the code.
